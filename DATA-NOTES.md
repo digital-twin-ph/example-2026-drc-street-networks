@@ -23,3 +23,39 @@ Congo* and `iso3` *COD*; the published values are kept beside them as `country_a
 and `correction` says why. Nothing else is changed: names, ids, positions and the other columns are as published.
 
 **Not yet reported** to the database's authors: the practitioner checks it first.
+
+## People crossing the Uganda–DR Congo border, from IOM's flow monitoring (2026-12-05)
+
+**Source.** International Organization for Migration (IOM), January 2019, Displacement Tracking Matrix (DTM). *DTM
+Uganda- Flow monitoring (22 Dec 2018 - 05 Jan 2019)*. IOM, Uganda.
+[dtm.iom.int/datasets/uganda-flow-monitoring-22-dec-2018-05-jan-2019](https://dtm.iom.int/datasets/uganda-flow-monitoring-22-dec-2018-05-jan-2019),
+the file `FMR Data Uganda 22 Dec 2018 - 5 Jan 2019 pb.xlsx`, read 2026-12-05.
+
+**Not carried here.** IOM's [terms](https://dtm.iom.int/terms-and-conditions) allow viewing, downloading and printing
+for non-commercial use, and no redistribution or derivative works without IOM's prior written permission. Download the
+file from IOM's page; `provenance.json` gives its size and digest to check it against.
+
+**What it holds.** One sheet, `fmr data`: 3,278 rows, each a group of travellers counted together at a flow monitoring
+point, with where they came from and were going (country, then administrative levels 1 to 3), why, how, for how
+long, their nationality, and how many by sex and age; 13,532 people in all, over the 15 days. Six points: Busunga and
+Butogo (Bundibugyo), Mpondwe (Kasese), Kisoro Bus Station, and two landings on Lake Albert, Nsonga (Kikuube) and
+Canara (Kanara, Ntoroko).
+
+**Counted from it** (people a day, from the DR Congo into Uganda / out of Uganda into the DR Congo): Busunga 184 / 65;
+Mpondwe 114 / 94; Butogo 86 / 89; Nsonga 75 / 72; Kisoro Bus Station 39 / 14; Canara 35 / 20. Everyone counted at
+Nsonga and Canara travelled by boat.
+
+- **Nsonga, from the DR Congo:** from Djugu (the Bahema chiefdoms), Bunia and Irumu; 1,009 of 1,125 going to Kyangwali
+  refugee settlement, 109 to Kampala; most to visit family, then forced by conflict.
+- **Canara, from the DR Congo:** from Irumu, Bunia and Djugu; 384 to Ntoroko, 97 to Kampala, 27 to Kabarole; most
+  going home, then for work; 5 for health care.
+- **Health care, all six points, from the DR Congo:** 387 people, most for specialised or advanced care, at Busunga,
+  Butogo and Mpondwe, going to Bundibugyo, Kasese and Kampala.
+
+**What it does not hold.** The points' locations: they are named, not placed. The Congolese side of a lake crossing:
+only the point where the traveller was counted. Any other fortnight: two weeks over Christmas and the New Year, in
+the 2018 to 2020 outbreak in North Kivu and Ituri, at six of the border's points; IOM published the same counts for
+other periods, not read here.
+
+**Nothing changed.** The file is read as IOM publishes it. The counts are sums of `THE TOTAL OF PERSONS` by `5 FMP Name`,
+`11.1 Country` and `12.1 Country`, divided by the 15 days; the columns as IOM spells them.

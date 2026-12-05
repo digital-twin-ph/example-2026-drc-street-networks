@@ -110,5 +110,22 @@
  "settings": {
   "walking": "OSMnx's walk filter; 75 m a minute; 10, 20 and 30 minutes; 250 m margin",
   "driving": "OSMnx's drive filter; 250 m margin; 40 km an hour for the minutes"
+ },
+ "external": {
+  "FMR Data Uganda 22 Dec 2018 - 5 Jan 2019 pb.xlsx": {
+   "what": "IOM Displacement Tracking Matrix, Flow Monitoring Registry, Uganda–DR Congo border, 22 December 2018 to 5 January 2019. NOT CARRIED in this repository: IOM's terms allow no redistribution without its written permission. Download it from the page below and check it against this digest (DATA-NOTES.md)",
+   "bytes": 810618,
+   "sha256": "07069b76fec6a778a2726f04a97cb72770b314a1454333d126003de0006478d2",
+   "from": {
+    "source": "International Organization for Migration (IOM), January 2019, Displacement Tracking Matrix (DTM). DTM Uganda- Flow monitoring (22 Dec 2018 - 05 Jan 2019). IOM, Uganda",
+    "url": "https://dtm.iom.int/datasets/uganda-flow-monitoring-22-dec-2018-05-jan-2019",
+    "file": "FMR Data Uganda 22 Dec 2018 - 5 Jan 2019 pb.xlsx",
+    "bytes": 810618,
+    "sha256": "07069b76fec6a778a2726f04a97cb72770b314a1454333d126003de0006478d2",
+    "licence": "IOM DTM terms and conditions (https://dtm.iom.int/terms-and-conditions): non-commercial use; no redistribution or derivative works without IOM's prior written permission; credit DTM with the URL",
+    "retrieved": "2026-12-05"
+   },
+   "carried": false
+  }
  }
 }
