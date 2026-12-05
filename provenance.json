@@ -1,0 +1,100 @@
+{
+ "schema": "fieldwork/example-provenance/1",
+ "built": "2026-12-04",
+ "fieldwork": "0.215.0",
+ "files": {
+  "fieldwork-project.json.gz": {
+   "what": "Four workflows; each study area, street network and hospital carried inside",
+   "bytes": 19770494,
+   "sha256": "bdbcd81b025a9b3785ae49be092ba247c7f46397b7d4544a9e2df2ac9bcd1617"
+  }
+ },
+ "extracts": [
+  {
+   "source": "Geofabrik, OpenStreetMap extract of the Democratic Republic of the Congo",
+   "file": "congo-democratic-republic-261204.osm.pbf",
+   "url": "https://download.geofabrik.de/africa/congo-democratic-republic.html",
+   "bytes": 416940254,
+   "sha256": "5eace5675c18acf57a686ec072f4f3a82244ed2ec3b2a980653934fab7bb3846",
+   "licence": "ODbL 1.0",
+   "read": "Bunia and Goma walking; Ituri and North Kivu driving; Ituri driving, with every node kept, for the join"
+  },
+  {
+   "source": "Geofabrik, OpenStreetMap extract of South Sudan",
+   "file": "south-sudan-261204.osm.pbf",
+   "url": "https://download.geofabrik.de/africa/south-sudan.html",
+   "bytes": 139646805,
+   "sha256": "21e54630d1806bf6d98ea336b64ad51661da38aacf0c212066c784018a111755",
+   "licence": "ODbL 1.0",
+   "read": "Central Equatoria driving, with every node kept, for the join"
+  },
+  {
+   "source": "Overture Maps transportation, release 2026-11-18.0",
+   "url": "https://docs.overturemaps.org/guides/transportation/",
+   "read": "by range for Bunia and Goma, walking",
+   "licence": "ODbL 1.0"
+  },
+  {
+   "source": "Microsoft RoadDetections, Middle Africa",
+   "file": "Middle_Africa.zip",
+   "url": "https://github.com/microsoft/RoadDetections",
+   "bytes": 114804145,
+   "sha256": "9078f8076954a56f1480c8065f0760d532e11a28a075fbba6521ec7e55378380",
+   "licence": "ODbL 1.0",
+   "read": "Bunia and Goma"
+  }
+ ],
+ "places": [
+  {
+   "name": "Hôpital Général de Référence de Bunia",
+   "source": "OpenStreetMap way 611897245, amenity=hospital, the centre of its outline",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    30.23857,
+    1.5718
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Hôpital Général de Référence du Nord Kivu",
+   "source": "OpenStreetMap way 193634276, amenity=hospital, the centre of its outline",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    29.22448,
+    -1.67907
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Juba Teaching Hospital",
+   "source": "Overture Maps Places 2026-11-18.0, id c39f093c-36bd-4f9c-8506-ebf31e1d9367, confidence 0.95",
+   "read": "2026-12-05",
+   "coordinates": [
+    31.6087,
+    4.8504
+   ],
+   "licence": "CDLA Permissive 2.0"
+  }
+ ],
+ "boundaries": [
+  {
+   "what": "Bunia and Goma",
+   "source": "geoBoundaries COD-ADM2-63176286 (Référentiel Géographique Commun, OCHA DR Congo)",
+   "licence": "CC BY 3.0 IGO"
+  },
+  {
+   "what": "Ituri and North Kivu",
+   "source": "geoBoundaries COD-ADM1-28894549 (OpenStreetMap, Wambacher)",
+   "licence": "ODbL 1.0"
+  },
+  {
+   "what": "Central Equatoria",
+   "source": "geoBoundaries SSD ADM1 (South Sudan IMWG, NBS and OCHA)",
+   "licence": "CC BY 3.0 IGO"
+  }
+ ],
+ "settings": {
+  "walking": "OSMnx's walk filter; 75 m a minute; 10, 20 and 30 minutes; 250 m margin",
+  "driving": "OSMnx's drive filter; 250 m margin; 40 km an hour for the minutes"
+ }
+}

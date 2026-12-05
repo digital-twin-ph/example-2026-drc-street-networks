@@ -1,0 +1,20 @@
+Street networks: three sources, and routes across a border
+==========================================================
+
+This repository's own files are CC0 1.0 (LICENSE). The data the project carries keeps its own terms. Because it
+carries databases under the Open Database License, fieldwork-project.json.gz is distributed under ODbL 1.0.
+
+Street networks, OpenStreetMap: © OpenStreetMap contributors, ODbL 1.0 (openstreetmap.org/copyright). Read from
+          Geofabrik's extracts of the Democratic Republic of the Congo and South Sudan, dated 2026-12-04.
+
+Street networks, Overture Maps transportation: release 2026-11-18.0, ODbL 1.0, built largely from OpenStreetMap
+          (docs.overturemaps.org/attribution).
+
+Street networks, Microsoft RoadDetections: roads detected from Bing imagery, ODbL 1.0
+          (github.com/microsoft/RoadDetections).
+
+Hospitals: two from OpenStreetMap (ODbL 1.0); Juba Teaching Hospital from Overture Maps Places, CDLA Permissive 2.0.
+
+Boundaries: geoBoundaries. Ituri and North Kivu from OpenStreetMap via Wambacher, ODbL 1.0; Central Equatoria from the
+          South Sudan Information Management Working Group, the National Bureau of Statistics and OCHA, CC BY 3.0 IGO;
+          Bunia and Goma from the Référentiel Géographique Commun, OCHA DR Congo, CC BY 3.0 IGO.
