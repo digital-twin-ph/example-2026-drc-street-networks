@@ -7,6 +7,20 @@
    "what": "Four workflows; each study area, street network and hospital carried inside",
    "bytes": 19770494,
    "sha256": "bdbcd81b025a9b3785ae49be092ba247c7f46397b7d4544a9e2df2ac9bcd1617"
+  },
+  "data/lake-albert-ports.geojson": {
+   "what": "Lake Albert's two ports from the African Transport Systems Database, country corrected to DR Congo (DATA-NOTES.md)",
+   "bytes": 1474,
+   "sha256": "4da813681b71513aef34afe5b25b4e9c585a5f011271c2c3f7d55e79295dd6c4",
+   "from": {
+    "source": "African Transport Systems Database, Scientific Data 13:166 (2026), doi:10.1038/s41597-025-06483-7",
+    "url": "https://zenodo.org/records/17861120",
+    "file": "africa_iww_network.gpkg",
+    "bytes": 1564672,
+    "sha256": "083920b487145f6a1e34028b75460ab6e8976a76c11f6c0be3567b2ab32790ab",
+    "licence": "CC BY 4.0",
+    "retrieved": "2026-12-05"
+   }
   }
  },
  "extracts": [

@@ -12,6 +12,8 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
 | `fieldwork-project.json.gz` | The Fieldwork project, four workflows. Each street network is carried inside it |
 | `provenance.json` | Where every input came from, with sizes and digests |
 | `NOTICE.txt` | The terms of the data the project carries |
+| `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
+| `data/lake-albert-ports.geojson` | Lake Albert's two ports, for the workflows to come across the lake |
 
 Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.215.0.
 

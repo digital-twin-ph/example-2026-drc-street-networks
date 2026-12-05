@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.44240715,
+     1.3909340180000003
+    ]
+   },
+   "properties": {
+    "id": "iwwn_66",
+    "name": "Port de Kasenyi",
+    "country": "Democratic Republic of the Congo",
+    "iso3": "COD",
+    "infra": "IWW port",
+    "waterbody": "Lake Albert",
+    "country_as_published": "Republic of Congo",
+    "iso3_as_published": "COG",
+    "correction": "country and iso3 corrected from Republic of Congo (COG): the port is on the DR Congo shore of Lake Albert, and the database links it to DR Congo roads (COD)",
+    "source": "African Transport Systems Database, africa_iww_network.gpkg, Zenodo record 17861120, CC BY 4.0"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.23982797,
+     2.141588306
+    ]
+   },
+   "properties": {
+    "id": "iwwn_67",
+    "name": "Mahagi port",
+    "country": "Democratic Republic of the Congo",
+    "iso3": "COD",
+    "infra": "IWW port",
+    "waterbody": "Lake Albert",
+    "country_as_published": "Republic of Congo",
+    "iso3_as_published": "COG",
+    "correction": "country and iso3 corrected from Republic of Congo (COG): the port is on the DR Congo shore of Lake Albert, and the database links it to DR Congo roads (COD)",
+    "source": "African Transport Systems Database, africa_iww_network.gpkg, Zenodo record 17861120, CC BY 4.0"
+   }
+  }
+ ]
+}

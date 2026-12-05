@@ -18,3 +18,7 @@ Hospitals: two from OpenStreetMap (ODbL 1.0); Juba Teaching Hospital from Overtu
 Boundaries: geoBoundaries. Ituri and North Kivu from OpenStreetMap via Wambacher, ODbL 1.0; Central Equatoria from the
           South Sudan Information Management Working Group, the National Bureau of Statistics and OCHA, CC BY 3.0 IGO;
           Bunia and Goma from the Référentiel Géographique Commun, OCHA DR Congo, CC BY 3.0 IGO.
+
+Lake Albert's ports (data/lake-albert-ports.geojson): the African Transport Systems Database, Colombo, Pant, Young et
+          al., Scientific Data 13:166 (2026), doi:10.1038/s41597-025-06483-7, CC BY 4.0 (zenodo.org/records/17861120).
+          Country corrected for two ports; see DATA-NOTES.md.
