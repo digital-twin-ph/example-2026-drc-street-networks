@@ -39,6 +39,9 @@ Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0
 In the two lake workflows, **Append rows** stacks the road legs and the straight legs, and **Total within groups**
 adds them up for each journey.
 
+In the letter's workflow each case has its own pins and its own measures, and its map puts them in two groups, Case one
+and Case two. On the interactive map, one box in the layer list shows or hides a case's whole path.
+
 ## What it finds
 
 **The three sources, street by street** (walking, the study area with a 250 m margin):

@@ -3,14 +3,14 @@
  "built": "2026-12-06",
  "fieldwork": {
   "repository": "https://github.com/fieldwork-app/fieldwork",
-  "commit": "c86f397a",
-  "version": "0.217.0 (in development)"
+  "commit": "ace6f4a1",
+  "version": "0.218.0 (in development)"
  },
  "files": {
   "fieldwork-project.json.gz": {
    "what": "Nine workflows; each study area, street network, line layer, hospital and pin carried inside",
-   "bytes": 47307906,
-   "sha256": "bd5a57f625e7cf614a57921c32884003b27a37cd024c9999cc9eb50950a3e41c"
+   "bytes": 47308277,
+   "sha256": "370553c372fcebc395117c796aea4b5eaa0c2e172b38baf63d10bc909c9ff537"
   },
   "data/lake-albert-ports.geojson": {
    "what": "Lake Albert's two ports from the African Transport Systems Database, country corrected to DR Congo (DATA-NOTES.md)",
@@ -73,7 +73,7 @@
  ],
  "places": [
   {
-   "name": "H\u00f4pital G\u00e9n\u00e9ral de R\u00e9f\u00e9rence de Bunia",
+   "name": "Hôpital Général de Référence de Bunia",
    "source": "OpenStreetMap way 611897245, amenity=hospital, the centre of its outline",
    "read": "2026-12-05, Overpass",
    "coordinates": [
@@ -83,7 +83,7 @@
    "licence": "ODbL 1.0"
   },
   {
-   "name": "H\u00f4pital G\u00e9n\u00e9ral de R\u00e9f\u00e9rence du Nord Kivu",
+   "name": "Hôpital Général de Référence du Nord Kivu",
    "source": "OpenStreetMap way 193634276, amenity=hospital, the centre of its outline",
    "read": "2026-12-05, Overpass",
    "coordinates": [
@@ -286,7 +286,7 @@
  "boundaries": [
   {
    "what": "Bunia and Goma",
-   "source": "geoBoundaries COD-ADM2-63176286 (R\u00e9f\u00e9rentiel G\u00e9ographique Commun, OCHA DR Congo)",
+   "source": "geoBoundaries COD-ADM2-63176286 (Référentiel Géographique Commun, OCHA DR Congo)",
    "licence": "CC BY 3.0 IGO"
   },
   {
@@ -316,7 +316,7 @@
  },
  "external": {
   "FMR Data Uganda 22 Dec 2018 - 5 Jan 2019 pb.xlsx": {
-   "what": "IOM Displacement Tracking Matrix, Flow Monitoring Registry, Uganda\u2013DR Congo border, 22 December 2018 to 5 January 2019. NOT CARRIED in this repository: IOM's terms allow no redistribution without its written permission. Download it from the page below and check it against this digest (DATA-NOTES.md)",
+   "what": "IOM Displacement Tracking Matrix, Flow Monitoring Registry, Uganda–DR Congo border, 22 December 2018 to 5 January 2019. NOT CARRIED in this repository: IOM's terms allow no redistribution without its written permission. Download it from the page below and check it against this digest (DATA-NOTES.md)",
    "bytes": 810618,
    "sha256": "07069b76fec6a778a2726f04a97cb72770b314a1454333d126003de0006478d2",
    "from": {
@@ -333,13 +333,13 @@
  },
  "lines": [
   {
-   "what": "The Wanseko\u2013Panyimur ferry's route",
+   "what": "The Wanseko–Panyimur ferry's route",
    "source": "OpenStreetMap way 489540065, route=ferry, version 2, last edited 2019-06-06, read from the OpenStreetMap API 2026-12-06",
    "licence": "ODbL 1.0"
   },
   {
    "what": "The Albert Nile, Victoria Nile and Bahr al-Dschabal ways, waterway=river",
-   "source": "OpenStreetMap through Overpass, box 2.30\u20133.75 N, 31.00\u201332.15 E, data as of 2026-12-06T04:18:54Z",
+   "source": "OpenStreetMap through Overpass, box 2.30–3.75 N, 31.00–32.15 E, data as of 2026-12-06T04:18:54Z",
    "licence": "ODbL 1.0"
   }
  ]
