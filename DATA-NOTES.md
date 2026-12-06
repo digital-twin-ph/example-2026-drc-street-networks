@@ -59,3 +59,47 @@ other periods, not read here.
 
 **Nothing changed.** The file is read as IOM publishes it. The counts are sums of `THE TOTAL OF PERSONS` by `5 FMP Name`,
 `11.1 Country` and `12.1 Country`, divided by the 15 days; the columns as IOM spells them.
+
+## The reports a figure rests on, for authored notes (2026-12-06)
+
+Each figure below comes from a report, not from a dataset. Each report is to be written up as an authored note, in a
+person's own words, saying whose words and whose argument they are. None has been written here. Each entry gives the
+citation, how the report was read, and the facts the example takes from it.
+
+**Kyobe Bosa H, et al.** Cross-border transmission of Ebola virus disease caused by Bundibugyo virus into Uganda.
+*The Lancet Infectious Diseases* 26: e275–e276 (2026). Correspondence.
+[doi:10.1016/S1473-3099(26)00288-4](https://doi.org/10.1016/S1473-3099(26)00288-4). Closed access; read from the
+practitioner's copy.
+- Case one travelled from Nebbi to Arua by road, from Arua to Entebbe by chartered flight, and from Entebbe to Kibuli
+  Hospital by road.
+- Case two crossed by boat to Ntoroko, then travelled by bus to Nakasero Hospital.
+- It does not name where case two left the DR Congo. The example's Port de Kasenyi is a supposition.
+- Used by: *How far did the two people who started Uganda's outbreak travel…*, every leg.
+
+**The Independent (Uganda).** Resumption of the Wanseko–Panyimur ferry boosts business.
+<https://www.independent.co.ug/resumption-of-wanseko-panyimur-ferry-boosts-business/>. Date not recorded. Read from a
+search result only.
+- The crossing is 12 nautical miles, which is 22 km.
+- Used by: the Wanseko pin's `reported` column, beside the mapped line's 13.4 km.
+
+**allAfrica.** Nasasira launches Lake Albert ferry (2000). <https://allafrica.com/stories/200001180074.html>. Read from a
+search result only.
+- A round trip takes 1.5 to 2 hours.
+- Used by: the Wanseko pin's `reported` column.
+
+**allAfrica.** Kikuube intensifies surveillance, shuts border points with DRC (May 2026).
+<https://allafrica.com/stories/202605260464.html>. Read from a search result only.
+- It names Nsonga, Sebigoro, Buhuka and Kyehoro, and counts more than 24 illegal landing sites in Kikuube.
+- It spells *Sebigoro*; the pin, from OpenStreetMap, is *Sebagoro*.
+- Used by: the four Kikuube landings in *From Tchomia, Kasenyi and Mahagi Port, which Kikuube landing…*
+
+**ACAPS.** DRC: Ebola outbreak (22 May 2026).
+<https://www.acaps.org/fileadmin/Data_Product/Main_media/20260522_ACAPS_DRC_-_Ebola_outbreak.pdf>. Read from a search
+result only; the file was not downloaded.
+- People cross through Kasenyi, Mahagi Port and Tchomia outside screening.
+- Used by: the three Congolese landings in the same workflow.
+
+**Bunia to Kasenyi, 55 to 60 km via Bogoro.** Experiment 243 gives this as what "the reports" say. Its source is listed
+there only as Wikipedia's *Bunia* article (<https://en.wikipedia.org/wiki/Bunia>), for Kasenyi's jetty and the road via
+Bogoro. Which source gives the 55 to 60 km is not recorded. Confirm it before a note cites the figure.
+- Used by: the comparison with 85.6 km along the roads, in *How far is it from Bunia's general hospital to Ntoroko…*
