@@ -98,7 +98,18 @@ The two journeys in Kyobe Bosa et al., *The Lancet Infectious Diseases* 26: e275
 | Case two: Ntoroko to Nakasero Hospital, by bus | along the roads | 366.6 |
 
 The letter does not name where case two left the DR Congo. Port de Kasenyi, the documented crossing to Ntoroko, is a
-supposition, and its pin says so. Every pin's `on_imagery` column reads *not yet checked*.
+supposition, and its pin says so.
+
+**Each pin on imagery.** Every pin was checked on Esri World Imagery on 2026-12-06, and its `on_imagery` column says
+what is there. The pins have not been moved. Four are not where their names say:
+
+- **Kyehoro** is on open grassland. The nearest buildings are about 2.5 km to the northeast, and its coordinates are
+  rounded.
+- **Nsonga landing** is in the lake, about 180 m off the shore, with no boats seen.
+- **Ntoroko Landing Site** is off the peninsula's tip. The canoes are on its west beach, about 290 m away.
+- **Panyimur ferry terminal** is in the lake, off a marshy shore, with no jetty seen.
+
+The Goma and Juba hospitals' pins have no `on_imagery` column. Each sits on a compound of buildings.
 
 Each journey, its legs added up: case one 490.1 km, case two 404.9 km, Bunia to Ntoroko 123.9 km.
 
