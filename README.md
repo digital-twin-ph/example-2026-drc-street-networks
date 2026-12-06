@@ -9,10 +9,12 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
 - **Across Lake Albert:** how far are the legs of a journey that crosses the lake? Bunia by road to Port de Kasenyi,
   then by boat to Ntoroko; and the two journeys that carried Ebola into Uganda in 2026, as a published letter describes
   them, each leg on real geography.
+- **Over water:** how far is a crossing or a river journey when the water is the route? The Wanseko–Panyimur ferry as
+  OpenStreetMap maps it, and the Albert Nile from Pakwach to Nimule.
 
 | File | What it is |
 | --- | --- |
-| `fieldwork-project.json.gz` | The Fieldwork project, six workflows. Each street network is carried inside it |
+| `fieldwork-project.json.gz` | The Fieldwork project, eight workflows. Each street network is carried inside it |
 | `provenance.json` | Where every input came from, with sizes and digests |
 | `NOTICE.txt` | The terms of the data the project carries |
 | `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
@@ -30,6 +32,11 @@ Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0
 | *How far is Bunia's general hospital from Juba's teaching hospital by road, across the border?* | Central Equatoria and Ituri | Driving, from South Sudan's and the DRC's extracts, joined at the border | The same |
 | *How far is it from Bunia's general hospital to Ntoroko, by road to Port de Kasenyi and across Lake Albert?* | Ituri | Driving, from the DRC's extract | Measure distance along the roads for the road leg and in a straight line for the boat, each point to the one it names; a Map of both |
 | *How far did the two people who started Uganda's outbreak travel to reach care in Kampala, leg by leg?* | Uganda | Driving, from Uganda's extract | The same, for three road legs, the flight and the boat |
+| *How far is the Wanseko–Panyimur ferry crossing, as mapped and as reported?* | Uganda | Built from a Line layer: the ferry's route as mapped | Measure distance along the ferry's line and in a straight line; a Map of the three |
+| *How far is Nimule from Pakwach along the Albert Nile?* | Uganda | Built from a Line layer: the Nile's mapped reaches | The same, along the river |
+
+In the two lake workflows, **Append rows** stacks the road legs and the straight legs, and **Total within groups**
+adds them up for each journey.
 
 ## What it finds
 
@@ -89,6 +96,19 @@ The two journeys in Kyobe Bosa et al., *The Lancet Infectious Diseases* 26: e275
 The letter does not name where case two left the DR Congo. Port de Kasenyi, the documented crossing to Ntoroko, is a
 supposition, and its pin says so. Every pin's `on_imagery` column reads *not yet checked*.
 
+Each journey, its legs added up: case one 490.1 km, case two 404.9 km, Bunia to Ntoroko 123.9 km.
+
+**Over water.** Street network builds a network from a Line layer: each bend of a line is a junction, and lines join
+where they share a point. Measure distance then runs along the water.
+
+| Crossing or reach | Along the line | Straight |
+| --- | --- | --- |
+| The Wanseko–Panyimur ferry, OpenStreetMap way 489540065 | 13.4 km | 13.1 km |
+| Pakwach to Nimule, along the Albert Nile's 15 mapped ways named for the Nile | 200.6 km | 140.3 km |
+
+The Independent gives the ferry crossing as 12 nautical miles, 22 km; the mapped line is 13.4 km. Which is the route
+as sailed is not settled here. The reported figures are on the Wanseko pin, in its `reported` column.
+
 ## What it cannot show
 
 - **Bends.** A route is drawn from junction to junction. Where a road runs a long way between junctions, its bends are
@@ -96,7 +116,9 @@ supposition, and its pin says so. Every pin's `on_imagery` column reads *not yet
 - **Speed by road.** Every road is driven at the same speed. The network carries no road class, surface or season.
 - **Whether a road is open.** A mapped road may be closed, impassable in the rains, or unsafe. Insecurity in Ituri and
   North Kivu is not in any of these sources.
-- **Time over water.** No crossing time is in a workflow, and no speed is assumed for the boat or the flight.
+- **Time over water.** No crossing time is computed, and no speed is assumed for the boat or the flight. A reported
+  time is kept on its pin as reported.
+- **Whether water is navigable.** A river line joins water; it does not say a boat can pass.
 - **A bus route.** Case two's bus is measured as the shortest road, not the route a bus takes.
 - **The border crossing.** The route crosses where the roads meet. Whether that crossing is open, and what it takes to
   cross it, is not in the data.

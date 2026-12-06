@@ -3,14 +3,14 @@
  "built": "2026-12-06",
  "fieldwork": {
   "repository": "https://github.com/fieldwork-app/fieldwork",
-  "commit": "10c22836",
+  "commit": "c86f397a",
   "version": "0.217.0 (in development)"
  },
  "files": {
   "fieldwork-project.json.gz": {
-   "what": "Six workflows; each study area, street network, hospital and pin carried inside",
-   "bytes": 47289427,
-   "sha256": "11ea3ba983ac750ec80f21e6c37bfdf7236bab3f5c95d0a7beeb36e5fd3c59c4"
+   "what": "Eight workflows; each study area, street network, line layer, hospital and pin carried inside",
+   "bytes": 47306923,
+   "sha256": "5020f9882f2f58007678bb7197719e0e18ed2729f738bb70f0a679e7155e8483"
   },
   "data/lake-albert-ports.geojson": {
    "what": "Lake Albert's two ports from the African Transport Systems Database, country corrected to DR Congo (DATA-NOTES.md)",
@@ -171,6 +171,46 @@
     1.39093
    ],
    "licence": "CC BY 4.0"
+  },
+  {
+   "name": "Wanseko ferry terminal",
+   "source": "OpenStreetMap node 6525872151, amenity=ferry_terminal",
+   "read": "2026-12-06",
+   "coordinates": [
+    31.3773536,
+    2.1793947
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Panyimur ferry terminal",
+   "source": "OpenStreetMap node 4817757439, amenity=ferry_terminal",
+   "read": "2026-12-06",
+   "coordinates": [
+    31.346657,
+    2.2939068
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Pakwach",
+   "source": "OpenStreetMap node 311736035, place=village",
+   "read": "2026-12-06",
+   "coordinates": [
+    31.498716,
+    2.4608979
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Nimule",
+   "source": "OpenStreetMap node 2096234512, place=city",
+   "read": "2026-12-06",
+   "coordinates": [
+    32.0601419,
+    3.5969348
+   ],
+   "licence": "ODbL 1.0"
   }
  ],
  "boundaries": [
@@ -220,5 +260,17 @@
    },
    "carried": false
   }
- }
+ },
+ "lines": [
+  {
+   "what": "The Wanseko\u2013Panyimur ferry's route",
+   "source": "OpenStreetMap way 489540065, route=ferry, version 2, last edited 2019-06-06, read from the OpenStreetMap API 2026-12-06",
+   "licence": "ODbL 1.0"
+  },
+  {
+   "what": "The Albert Nile, Victoria Nile and Bahr al-Dschabal ways, waterway=river",
+   "source": "OpenStreetMap through Overpass, box 2.30\u20133.75 N, 31.00\u201332.15 E, data as of 2026-12-06T04:18:54Z",
+   "licence": "ODbL 1.0"
+  }
+ ]
 }
