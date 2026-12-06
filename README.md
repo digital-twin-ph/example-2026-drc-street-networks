@@ -6,16 +6,19 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
   Geofabrik's OpenStreetMap extract, Overture Maps transportation, and Microsoft's road detections.
 - **Between towns:** how far is one hospital from another by road, and how long would it take? From Bunia to Goma,
   within the DRC, and from Juba to Bunia, across the border between South Sudan and the DRC.
+- **Across Lake Albert:** how far are the legs of a journey that crosses the lake? Bunia by road to Port de Kasenyi,
+  then by boat to Ntoroko; and the two journeys that carried Ebola into Uganda in 2026, as a published letter describes
+  them, each leg on real geography.
 
 | File | What it is |
 | --- | --- |
-| `fieldwork-project.json.gz` | The Fieldwork project, four workflows. Each street network is carried inside it |
+| `fieldwork-project.json.gz` | The Fieldwork project, six workflows. Each street network is carried inside it |
 | `provenance.json` | Where every input came from, with sizes and digests |
 | `NOTICE.txt` | The terms of the data the project carries |
 | `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
-| `data/lake-albert-ports.geojson` | Lake Albert's two ports, for the workflows to come across the lake |
+| `data/lake-albert-ports.geojson` | Lake Albert's two ports, Port de Kasenyi used in the lake workflows |
 
-Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.215.0.
+Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0.
 
 ## The workflows
 
@@ -25,6 +28,8 @@ Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0
 | *Which streets reach Goma's hospital on foot, by source?* | Goma | The same | The same |
 | *How far is Goma's general hospital from Bunia's by road?* | Ituri and North Kivu | Driving, from the DRC's extract | Measure distance along the roads; a Map of the route; a Table of its distance and time |
 | *How far is Bunia's general hospital from Juba's teaching hospital by road, across the border?* | Central Equatoria and Ituri | Driving, from South Sudan's and the DRC's extracts, joined at the border | The same |
+| *Kasenyi to Ntoroko: Bunia by road to the port, then across the lake* | Ituri | Driving, from the DRC's extract | Measure distance along the roads for the road leg and in a straight line for the boat, each point to the one it names; a Map of both |
+| *The Lancet letter's two journeys, drawn again* | Uganda | Driving, from Uganda's extract | The same, for three road legs, the flight and the boat |
 
 ## What it finds
 
@@ -32,14 +37,14 @@ Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0
 
 | | Streets | km of street | Junctions of 3 or more | Dead ends | Connected parts | Share in the largest |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bunia, Geofabrik | 16,506 | 1,216 | 9,196 | 2,838 | 34 | 99.5% |
+| Bunia, Geofabrik | 17,634 | 1,315 | 9,827 | 3,059 | 36 | 99.4% |
 | Bunia, Overture | 17,121 | 1,240 | 9,280 | 2,824 | 30 | 99.1% |
 | Bunia, Microsoft | 7,445 | 764 | 4,120 | 1,101 | 76 | 98.0% |
-| Goma, Geofabrik | 9,430 | 780 | 5,518 | 1,051 | 17 | 98.5% |
+| Goma, Geofabrik | 10,355 | 858 | 6,064 | 1,140 | 19 | 98.2% |
 | Goma, Overture | 9,940 | 806 | 5,778 | 1,095 | 15 | 99.6% |
 | Goma, Microsoft | 8,253 | 747 | 4,785 | 797 | 46 | 99.0% |
 
-Overture is built largely from OpenStreetMap, so it follows Geofabrik closely. Microsoft's roads are detected from
+Overture is built largely from OpenStreetMap, so it is not an independent comparison. Microsoft's roads are detected from
 imagery, so they are the independent comparison: fewer streets in Bunia, in more pieces. In Goma, the general
 hospital's nearest Microsoft junction is on a piece of two junctions, so its walk reaches almost nothing. The step names
 the site and the piece rather than leaving a speck unexplained. Side by side shows where the sources differ. It does not
@@ -50,7 +55,7 @@ say which is right.
 | | Along the roads | In all | Hours |
 | --- | --- | --- | --- |
 | Bunia to Goma | 520.0 km | 520.2 km | 13.0 |
-| Juba to Bunia | 520.6 km | 520.8 km | 13.0 |
+| Juba to Bunia | 516.3 km | 516.5 km | 12.9 |
 
 The distance is three legs: from the hospital onto the road network (D1), along it (D2), and off it to the other
 hospital (D3). The route from Juba goes south through Yei, crosses the border near Morobo, and comes down through Aru to
@@ -61,6 +66,29 @@ Change the speed in Measure distance's **Configure…**.
 their roads share OpenStreetMap nodes at the border. Read on their own, the two networks share the border's nodes but
 no route crosses between them.
 
+**Across Lake Albert.** No street network crosses the lake, so each journey is split into legs at its ports and
+landings. A road leg is measured along the roads, and a boat or a flight in a straight line. Each pin carries a `pair`
+column, and Measure distance takes each point to the pin with the same `pair`, not to the nearest.
+
+| Leg | Measured | km |
+| --- | --- | --- |
+| Bunia's general hospital to Port de Kasenyi | along the roads | 85.6 |
+| Port de Kasenyi to Ntoroko Landing Site, by boat | straight | 38.3 |
+
+The two journeys in Kyobe Bosa et al., *The Lancet Infectious Diseases* 26: e275–e276 (2026),
+[doi:10.1016/S1473-3099(26)00288-4](https://doi.org/10.1016/S1473-3099(26)00288-4) (closed access), each leg as the letter names it:
+
+| Leg | Measured | km |
+| --- | --- | --- |
+| Case one: Nebbi to Arua Airfield, by road | along the roads | 76.1 |
+| Case one: Arua to Entebbe International Airport, chartered flight | straight | 374.1 |
+| Case one: Entebbe International Airport to Kibuli Muslim Hospital, by road | along the roads | 39.9 |
+| Case two: Port de Kasenyi to Ntoroko Landing Site, by boat | straight | 38.3 |
+| Case two: Ntoroko to Nakasero Hospital, by bus | along the roads | 366.6 |
+
+The letter does not name where case two left the DR Congo. Port de Kasenyi, the documented crossing to Ntoroko, is a
+supposition, and its pin says so. Every pin's `on_imagery` column reads *not yet checked*.
+
 ## What it cannot show
 
 - **Bends.** A route is drawn from junction to junction. Where a road runs a long way between junctions, its bends are
@@ -68,11 +96,14 @@ no route crosses between them.
 - **Speed by road.** Every road is driven at the same speed. The network carries no road class, surface or season.
 - **Whether a road is open.** A mapped road may be closed, impassable in the rains, or unsafe. Insecurity in Ituri and
   North Kivu is not in any of these sources.
+- **Time over water.** No crossing time is in a workflow, and no speed is assumed for the boat or the flight.
+- **A bus route.** Case two's bus is measured as the shortest road, not the route a bus takes.
 - **The border crossing.** The route crosses where the roads meet. Whether that crossing is open, and what it takes to
   cross it, is not in the data.
 
 ## Checked
 
-Each workflow was run in Fieldwork 0.215.0 in Chromium, the project exported, and the export imported into a clean
-browser and the cross-border route run again: 520.8 km, the same to the metre. Network measures follow OSMnx's
+Each workflow was run in Fieldwork 0.217.0 in Chromium, the project exported, and the export imported into a clean
+browser and the cross-border route and the letter's journeys run again: 516.5 km from Juba to Bunia, and each of the
+letter's road legs, the same to the metre. Network measures follow OSMnx's
 definitions.

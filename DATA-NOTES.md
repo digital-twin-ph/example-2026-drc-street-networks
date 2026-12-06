@@ -1,6 +1,6 @@
 # Data notes
 
-Notes on the data this example uses or is gathering, and what was done to it. For the workflows to come across Lake
+Notes on the data this example uses or is gathering, and what was done to it. For the workflows across Lake
 Albert, see Fieldwork's experiment 243, *Routes over water, from local knowledge*.
 
 ## Lake Albert's ports, from the African Transport Systems Database (2026-12-05)

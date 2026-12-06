@@ -1,12 +1,16 @@
 {
  "schema": "fieldwork/example-provenance/1",
- "built": "2026-12-04",
- "fieldwork": "0.215.0",
+ "built": "2026-12-06",
+ "fieldwork": {
+  "repository": "https://github.com/fieldwork-app/fieldwork",
+  "commit": "10c22836",
+  "version": "0.217.0 (in development)"
+ },
  "files": {
   "fieldwork-project.json.gz": {
-   "what": "Four workflows; each study area, street network and hospital carried inside",
-   "bytes": 19770494,
-   "sha256": "bdbcd81b025a9b3785ae49be092ba247c7f46397b7d4544a9e2df2ac9bcd1617"
+   "what": "Six workflows; each study area, street network, hospital and pin carried inside",
+   "bytes": 47289314,
+   "sha256": "135fe88e7e6526340c83d33db1df998a271f184a03f7602f9efb37ddfa63213a"
   },
   "data/lake-albert-ports.geojson": {
    "what": "Lake Albert's two ports from the African Transport Systems Database, country corrected to DR Congo (DATA-NOTES.md)",
@@ -31,7 +35,7 @@
    "bytes": 416940254,
    "sha256": "5eace5675c18acf57a686ec072f4f3a82244ed2ec3b2a980653934fab7bb3846",
    "licence": "ODbL 1.0",
-   "read": "Bunia and Goma walking; Ituri and North Kivu driving; Ituri driving, with every node kept, for the join"
+   "read": "Bunia and Goma walking; Ituri and North Kivu driving; Ituri driving, with every node kept, for the join; Ituri driving, for Bunia to Port de Kasenyi"
   },
   {
    "source": "Geofabrik, OpenStreetMap extract of South Sudan",
@@ -41,6 +45,15 @@
    "sha256": "21e54630d1806bf6d98ea336b64ad51661da38aacf0c212066c784018a111755",
    "licence": "ODbL 1.0",
    "read": "Central Equatoria driving, with every node kept, for the join"
+  },
+  {
+   "source": "Geofabrik, OpenStreetMap extract of Uganda",
+   "file": "uganda-261205.osm.pbf",
+   "url": "https://download.geofabrik.de/africa/uganda.html",
+   "bytes": 372381235,
+   "sha256": "6ac5e4f9d7514559af34e65ed1fb91050f7680b1760ac45e7cf100303f7d9db8",
+   "licence": "ODbL 1.0",
+   "read": "Uganda driving, for the letter's road legs"
   },
   {
    "source": "Overture Maps transportation, release 2026-11-18.0",
@@ -60,7 +73,7 @@
  ],
  "places": [
   {
-   "name": "Hôpital Général de Référence de Bunia",
+   "name": "H\u00f4pital G\u00e9n\u00e9ral de R\u00e9f\u00e9rence de Bunia",
    "source": "OpenStreetMap way 611897245, amenity=hospital, the centre of its outline",
    "read": "2026-12-05, Overpass",
    "coordinates": [
@@ -70,7 +83,7 @@
    "licence": "ODbL 1.0"
   },
   {
-   "name": "Hôpital Général de Référence du Nord Kivu",
+   "name": "H\u00f4pital G\u00e9n\u00e9ral de R\u00e9f\u00e9rence du Nord Kivu",
    "source": "OpenStreetMap way 193634276, amenity=hospital, the centre of its outline",
    "read": "2026-12-05, Overpass",
    "coordinates": [
@@ -88,12 +101,82 @@
     4.8504
    ],
    "licence": "CDLA Permissive 2.0"
+  },
+  {
+   "name": "Nebbi",
+   "source": "OpenStreetMap node 311736627, place=town",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    31.08999,
+    2.47855
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Arua Airfield",
+   "source": "OpenStreetMap relation 13453149, aeroway=aerodrome, HUAR, the centre of its outline",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    30.91211,
+    3.04931
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Entebbe International Airport",
+   "source": "OpenStreetMap way 669659157, aeroway=aerodrome, EBB, the centre of its outline",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    32.44712,
+    0.03901
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Kibuli Muslim Hospital",
+   "source": "OpenStreetMap relation 11051247, amenity=hospital, the centre of its outline",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    32.59514,
+    0.30942
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Nakasero Hospital",
+   "source": "OpenStreetMap way 800997929, amenity=hospital, the centre of its outline",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    32.57947,
+    0.32689
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Ntoroko Landing Site",
+   "source": "OpenStreetMap node 3853449506",
+   "read": "2026-12-05, Overpass",
+   "coordinates": [
+    30.54144,
+    1.05937
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Port de Kasenyi",
+   "source": "African Transport Systems Database iwwn_66, country corrected (DATA-NOTES.md); data/lake-albert-ports.geojson",
+   "read": "2026-12-05",
+   "coordinates": [
+    30.44241,
+    1.39093
+   ],
+   "licence": "CC BY 4.0"
   }
  ],
  "boundaries": [
   {
    "what": "Bunia and Goma",
-   "source": "geoBoundaries COD-ADM2-63176286 (Référentiel Géographique Commun, OCHA DR Congo)",
+   "source": "geoBoundaries COD-ADM2-63176286 (R\u00e9f\u00e9rentiel G\u00e9ographique Commun, OCHA DR Congo)",
    "licence": "CC BY 3.0 IGO"
   },
   {
@@ -105,6 +188,16 @@
    "what": "Central Equatoria",
    "source": "geoBoundaries SSD ADM1 (South Sudan IMWG, NBS and OCHA)",
    "licence": "CC BY 3.0 IGO"
+  },
+  {
+   "what": "Ituri",
+   "source": "geoBoundaries COD-ADM1-28894549 (OpenStreetMap, Wambacher)",
+   "licence": "ODbL 1.0"
+  },
+  {
+   "what": "Uganda",
+   "source": "geoBoundaries UGA-ADM0-62106908 (OpenStreetMap, Wambacher)",
+   "licence": "ODbL 1.0"
   }
  ],
  "settings": {
@@ -113,7 +206,7 @@
  },
  "external": {
   "FMR Data Uganda 22 Dec 2018 - 5 Jan 2019 pb.xlsx": {
-   "what": "IOM Displacement Tracking Matrix, Flow Monitoring Registry, Uganda–DR Congo border, 22 December 2018 to 5 January 2019. NOT CARRIED in this repository: IOM's terms allow no redistribution without its written permission. Download it from the page below and check it against this digest (DATA-NOTES.md)",
+   "what": "IOM Displacement Tracking Matrix, Flow Monitoring Registry, Uganda\u2013DR Congo border, 22 December 2018 to 5 January 2019. NOT CARRIED in this repository: IOM's terms allow no redistribution without its written permission. Download it from the page below and check it against this digest (DATA-NOTES.md)",
    "bytes": 810618,
    "sha256": "07069b76fec6a778a2726f04a97cb72770b314a1454333d126003de0006478d2",
    "from": {
