@@ -14,7 +14,7 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
 
 | File | What it is |
 | --- | --- |
-| `fieldwork-project.json.gz` | The Fieldwork project, eight workflows. Each street network is carried inside it |
+| `fieldwork-project.json.gz` | The Fieldwork project, nine workflows. Each street network is carried inside it |
 | `provenance.json` | Where every input came from, with sizes and digests |
 | `NOTICE.txt` | The terms of the data the project carries |
 | `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
@@ -34,6 +34,7 @@ Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0
 | *How far did the two people who started Uganda's outbreak travel to reach care in Kampala, leg by leg?* | Uganda | Driving, from Uganda's extract | The same, for three road legs, the flight and the boat |
 | *How far is the Wanseko–Panyimur ferry crossing, as mapped and as reported?* | Uganda | Built from a Line layer: the ferry's route as mapped | Measure distance along the ferry's line and in a straight line; a Map of the three |
 | *How far is Nimule from Pakwach along the Albert Nile?* | Uganda | Built from a Line layer: the Nile's mapped reaches | The same, along the river |
+| *From Tchomia, Kasenyi and Mahagi Port, which Kikuube landing is nearest across the lake, and how far?* | Uganda | None | Measure distance in a straight line from each Congolese landing to the nearest of four in Kikuube; a Map of both shores |
 
 In the two lake workflows, **Append rows** stacks the road legs and the straight legs, and **Total within groups**
 adds them up for each journey.
@@ -108,6 +109,17 @@ where they share a point. Measure distance then runs along the water.
 
 The Independent gives the ferry crossing as 12 nautical miles, 22 km; the mapped line is 13.4 km. Which is the route
 as sailed is not settled here. The reported figures are on the Wanseko pin, in its `reported` column.
+
+**Landings no dataset holds.** The reports name crossings from Tchomia, Kasenyi and Mahagi Port to landings in
+Kikuube: Nsonga, Sebagoro, Kyehoro and Buhuka. Each is a pin from OpenStreetMap, a boatyard where one is mapped.
+
+| From | Nearest Kikuube landing | Straight |
+| --- | --- | --- |
+| Tchomia | Nsonga | 35.7 km |
+| Kasenyi | Nsonga | 36.8 km |
+| Mahagi Port | Kyehoro | 75.8 km |
+
+Nearest is not where boats go: it is the shortest crossing among the four.
 
 ## What it cannot show
 

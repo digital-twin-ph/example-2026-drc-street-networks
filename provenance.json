@@ -8,9 +8,9 @@
  },
  "files": {
   "fieldwork-project.json.gz": {
-   "what": "Eight workflows; each study area, street network, line layer, hospital and pin carried inside",
-   "bytes": 47306923,
-   "sha256": "5020f9882f2f58007678bb7197719e0e18ed2729f738bb70f0a679e7155e8483"
+   "what": "Nine workflows; each study area, street network, line layer, hospital and pin carried inside",
+   "bytes": 47307906,
+   "sha256": "bd5a57f625e7cf614a57921c32884003b27a37cd024c9999cc9eb50950a3e41c"
   },
   "data/lake-albert-ports.geojson": {
    "what": "Lake Albert's two ports from the African Transport Systems Database, country corrected to DR Congo (DATA-NOTES.md)",
@@ -209,6 +209,76 @@
    "coordinates": [
     32.0601419,
     3.5969348
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Tchomia",
+   "source": "OpenStreetMap node 5881250508, place=town",
+   "read": "2026-12-06",
+   "coordinates": [
+    30.48337,
+    1.44187
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Kasenyi",
+   "source": "OpenStreetMap node 1157932555, place=town",
+   "read": "2026-12-06",
+   "coordinates": [
+    30.43825,
+    1.39025
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Mahagi Port",
+   "source": "OpenStreetMap node 1157860143, place=village",
+   "read": "2026-12-06",
+   "coordinates": [
+    31.23737,
+    2.13801
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Nsonga landing",
+   "source": "OpenStreetMap node 2116516999, waterway=boatyard",
+   "read": "2026-12-06",
+   "coordinates": [
+    30.73448,
+    1.2414
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Sebagoro landing",
+   "source": "OpenStreetMap node 2722905759, waterway=boatyard",
+   "read": "2026-12-06",
+   "coordinates": [
+    30.91377,
+    1.44677
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Kyehoro",
+   "source": "OpenStreetMap node 2229120036, place=village",
+   "read": "2026-12-06",
+   "coordinates": [
+    30.95,
+    1.51667
+   ],
+   "licence": "ODbL 1.0"
+  },
+  {
+   "name": "Buhuka",
+   "source": "OpenStreetMap node 2229101338, place=town",
+   "read": "2026-12-06",
+   "coordinates": [
+    30.74103,
+    1.23862
    ],
    "licence": "ODbL 1.0"
   }
