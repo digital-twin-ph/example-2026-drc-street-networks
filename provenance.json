@@ -9,8 +9,8 @@
  "files": {
   "fieldwork-project.json.gz": {
    "what": "Six workflows; each study area, street network, hospital and pin carried inside",
-   "bytes": 47289314,
-   "sha256": "135fe88e7e6526340c83d33db1df998a271f184a03f7602f9efb37ddfa63213a"
+   "bytes": 47289427,
+   "sha256": "11ea3ba983ac750ec80f21e6c37bfdf7236bab3f5c95d0a7beeb36e5fd3c59c4"
   },
   "data/lake-albert-ports.geojson": {
    "what": "Lake Albert's two ports from the African Transport Systems Database, country corrected to DR Congo (DATA-NOTES.md)",

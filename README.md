@@ -28,8 +28,8 @@ Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0
 | *Which streets reach Goma's hospital on foot, by source?* | Goma | The same | The same |
 | *How far is Goma's general hospital from Bunia's by road?* | Ituri and North Kivu | Driving, from the DRC's extract | Measure distance along the roads; a Map of the route; a Table of its distance and time |
 | *How far is Bunia's general hospital from Juba's teaching hospital by road, across the border?* | Central Equatoria and Ituri | Driving, from South Sudan's and the DRC's extracts, joined at the border | The same |
-| *Kasenyi to Ntoroko: Bunia by road to the port, then across the lake* | Ituri | Driving, from the DRC's extract | Measure distance along the roads for the road leg and in a straight line for the boat, each point to the one it names; a Map of both |
-| *The Lancet letter's two journeys, drawn again* | Uganda | Driving, from Uganda's extract | The same, for three road legs, the flight and the boat |
+| *How far is it from Bunia's general hospital to Ntoroko, by road to Port de Kasenyi and across Lake Albert?* | Ituri | Driving, from the DRC's extract | Measure distance along the roads for the road leg and in a straight line for the boat, each point to the one it names; a Map of both |
+| *How far did the two people who started Uganda's outbreak travel to reach care in Kampala, leg by leg?* | Uganda | Driving, from Uganda's extract | The same, for three road legs, the flight and the boat |
 
 ## What it finds
 
