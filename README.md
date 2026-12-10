@@ -20,7 +20,7 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
 | `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
 | `data/lake-albert-ports.geojson` | Lake Albert's two ports, Port de Kasenyi used in the lake workflows |
 
-Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0.
+Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0; the story map needs 0.225.0.
 
 ## The workflows
 
@@ -41,6 +41,17 @@ adds them up for each journey.
 
 In the letter's workflow each case has its own pins and its own measures, and its map puts them in two groups, Case one
 and Case two. On the interactive map, one box in the layer list shows or hides a case's whole path.
+
+## The story map
+
+The project writes towards a **story map** of the letter's two journeys: on the Notes tab, **Draft as → Story map**.
+Seven sections, each a marked step of the letter's workflow with a note of its own: an overview, case one's three
+legs, case two's two, and both journeys together. The map plays each section's legs, a car, a plane, a boat or a bus
+moving along the leg's line. The legs are put in order by `point_pair` and each one's icon chosen by `point_leg`, the
+columns the pins' `pair` and `leg` become on Measure distance's lines.
+
+The seven notes retell the letter's facts in their own words and quote nothing. They were drafted for the author's
+review.
 
 ## What it finds
 
@@ -155,3 +166,7 @@ Each workflow was run in Fieldwork 0.217.0 in Chromium, the project exported, an
 browser and the cross-border route and the letter's journeys run again: 516.5 km from Juba to Bunia, and each of the
 letter's road legs, the same to the metre. Network measures follow OSMnx's
 definitions.
+
+The story map was opened in Fieldwork 0.225.0 in Chromium from the project imported into a clean browser: seven
+sections, and each leg's icon ending at the pin the leg is measured to, with reduced motion as without
+(`tests/a-story-map.browser.mjs` in Fieldwork).
