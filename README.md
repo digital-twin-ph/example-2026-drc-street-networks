@@ -20,7 +20,7 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
 | `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
 | `data/lake-albert-ports.geojson` | Lake Albert's two ports, Port de Kasenyi used in the lake workflows |
 
-Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0; the story map needs 0.225.0.
+Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0; the story map needs 0.228.0.
 
 ## The workflows
 
@@ -50,7 +50,21 @@ legs, case two's two, and both journeys together. The map plays each section's l
 moving along the leg's line. The legs are put in order by `point_pair` and each one's icon chosen by `point_leg`, the
 columns the pins' `pair` and `leg` become on Measure distance's lines.
 
-The seven notes retell the letter's facts in their own words and quote nothing. They were drafted for the author's
+The story opens with a title, a subtitle and an introduction, and ends with a conclusion, how the distances were made,
+and sources and credits.
+
+After the seven sections, **Explore** is five more stops, each a note with a picture and a place on the map:
+
+| Stop | Picture | The map shows |
+| --- | --- | --- |
+| What lies behind this map | The workflow on Fieldwork's canvas | Both journeys whole |
+| Arua | Arua's airstrip, Sandra Aceng, 2020, CC BY-SA 4.0 | Arua |
+| Entebbe | Entebbe's terminal, Petter Lundkvist, 2009, CC BY 3.0 | Entebbe |
+| Lake Albert | Panyimur landing, Jim Joel, 2018, CC BY-SA 4.0 | The crossing from Ntoroko's shore |
+| Uganda's roads | The roads' step in Fieldwork's Inspector | Kampala, where both journeys end |
+
+The photos are from Wikimedia Commons and are carried inside the project. The notes retell the letter's facts in their
+own words and quote nothing. They, the introduction, the conclusion and the other parts were drafted for the author's
 review.
 
 ## What it finds
@@ -169,4 +183,6 @@ definitions.
 
 The story map was opened in Fieldwork 0.225.0 in Chromium from the project imported into a clean browser: seven
 sections, and each leg's icon ending at the pin the leg is measured to, with reduced motion as without
-(`tests/a-story-map.browser.mjs` in Fieldwork).
+(`tests/a-story-map.browser.mjs` in Fieldwork). Its Explore stops and parts were added in Fieldwork 0.228.0 and the
+project exported again; every workflow's steps were checked for overlap on the canvas, and the letter's and the
+ferry's, which had steps partly on one another, were laid out with **Tidy**.
