@@ -20,7 +20,7 @@ A Fieldwork worked example in the eastern DRC and South Sudan. Two questions are
 | `DATA-NOTES.md` | Notes on the data, and what was corrected in it |
 | `data/lake-albert-ports.geojson` | Lake Albert's two ports, Port de Kasenyi used in the lake workflows |
 
-Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0; the story map needs 0.228.0.
+Open `fieldwork-project.json.gz` in Fieldwork with **Import**. Needs Fieldwork 0.217.0; the story map needs 0.228.0, and the letter's journeys' times 0.229.0.
 
 ## The workflows
 
@@ -114,13 +114,20 @@ column, and Measure distance takes each point to the pin with the same `pair`, n
 The two journeys in Kyobe Bosa et al., *The Lancet Infectious Diseases* 26: e275–e276 (2026),
 [doi:10.1016/S1473-3099(26)00288-4](https://doi.org/10.1016/S1473-3099(26)00288-4) (closed access), each leg as the letter names it:
 
-| Leg | Measured | km |
-| --- | --- | --- |
-| Case one: Nebbi to Arua Airfield, by road | along the roads | 76.1 |
-| Case one: Arua to Entebbe International Airport, chartered flight | straight | 374.1 |
-| Case one: Entebbe International Airport to Kibuli Muslim Hospital, by road | along the roads | 39.9 |
-| Case two: Port de Kasenyi to Ntoroko Landing Site, by boat | straight | 38.3 |
-| Case two: Ntoroko to Nakasero Hospital, by bus | along the roads | 366.6 |
+| Leg | Measured | km | Minutes |
+| --- | --- | --- | --- |
+| Case one: Nebbi to Arua Airfield, by road | along the roads | 76.1 | 81.0, by car |
+| Case one: Arua to Entebbe International Airport, chartered flight | straight | 374.1 | 80 (70 to 95), stated |
+| Case one: Entebbe International Airport to Kibuli Muslim Hospital, by road | along the roads | 39.9 | 40.8, by car |
+| Case two: Port de Kasenyi to Ntoroko Landing Site, by boat | straight | 38.3 | 180 (150 to 300), stated |
+| Case two: Ntoroko to Nakasero Hospital, by bus | along the roads | 366.6 | 322.9, by car |
+
+A road leg's minutes are a car's on the shortest road, at the speed posted on each road where OpenStreetMap has one and
+otherwise the street engine's speed for its class, with 2 seconds at each traffic signal. They are not a bus's, and no
+road is known to be open. The flight's and the boat's are stated on their steps, with where each comes from: Eagle
+Air's scheduled Arua–Entebbe flight, 1 h 20 min gate to gate (FlightConnections, read 12 December 2026), and 70 to 95
+minutes for a charter in another aircraft; Congolese wooden cargo boats "take 3 hours to cross lake Albert" (The
+Cooperator, 2022), 2.5 to 5 hours on the water. Waiting at an airfield or a landing is in none of them.
 
 The letter does not name where case two left the DR Congo. Port de Kasenyi, the documented crossing to Ntoroko, is a
 supposition, and its pin says so.
